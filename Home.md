@@ -12,6 +12,16 @@ Google日本語入力用: [google-risc-roman-table.txt](https://github.com/user-
 
 RISCかな配列を覚えるためのブラウザゲームです。[開く](http://kaoriha.org/risc-kana-layout/)
 
+配列表を印刷して、英単語のように覚えるのがお勧めです。
+
+- [Basic配列表.pdf](https://github.com/user-attachments/files/16517117/basic.pdf)
+- [Advanced配列表.pdf](https://github.com/user-attachments/files/16517118/advanced.pdf)
+- [Practical配列表.pdf](https://github.com/user-attachments/files/16517119/practical.pdf)
+- [Maniac配列表.pdf](https://github.com/user-attachments/files/16517120/maniac.pdf)
+
+Practicalで全ステージ「たいへんよくできました」を出せば、ローマ字よりだいぶ速くなります。
+おそらく20～200時間かかるでしょう。
+
 ## RISCかな配列とは
 
 ローマ字入力を打ちやすく改良したのがRISCかな配列です。

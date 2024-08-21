@@ -4,7 +4,7 @@
 
 ## ローマ字テーブルファイル
 
-Google日本語入力用: [google-risc-roman-table.txt](https://github.com/user-attachments/files/16462822/google-risc-roman-table.txt)
+Google日本語入力用: [google-risc-roman-table.txt](https://github.com/user-attachments/files/16683754/google-risc-roman-table.txt)
 
 他のIME用のファイルにコンバートされたかたは、[issue](https://github.com/hajimen/risc-kana-layout/issues)にお寄せいただけると幸いです。
 
@@ -14,10 +14,10 @@ RISCかな配列を覚えるためのブラウザゲームです。[開く](http
 
 配列表を印刷して、英単語のように覚えるのがお勧めです。
 
-- [Basic配列表.pdf](https://github.com/user-attachments/files/16517117/basic.pdf)
-- [Advanced配列表.pdf](https://github.com/user-attachments/files/16517118/advanced.pdf)
-- [Practical配列表.pdf](https://github.com/user-attachments/files/16517119/practical.pdf)
-- [Maniac配列表.pdf](https://github.com/user-attachments/files/16517120/maniac.pdf)
+- [Basic配列表.pdf](https://github.com/user-attachments/files/16683756/basic.pdf)
+- [Advanced配列表.pdf](https://github.com/user-attachments/files/16683758/advanced.pdf)
+- [Practical配列表.pdf](https://github.com/user-attachments/files/16683759/practical.pdf)
+- [Maniac配列表.pdf](https://github.com/user-attachments/files/16683762/maniac.pdf)
 
 Practicalで全ステージ「たいへんよくできました」を出せば、ローマ字よりだいぶ速くなります。
 おそらく200～2000時間かかるでしょう。
@@ -48,86 +48,86 @@ RISCかな配列は、左手0～2打→右手1打の打鍵列で1モーラを出
 
 |   |   |   |   |   |
 |---|---|---|---|---|
-|あ d n|い _ j|う _ o|え g j|お f p|
-|ぁ c h|ぃ vd j|ぅ ef u|ぇ wd n|ぉ wd m|
-|   |うぃ ef j|   |うぇ dw k|うぉ ef n|
-|ゔぁ dw p|ゔぃ x i|ゔ v u|ゔぇ wd p|ゔぉ wd l|
-|か _ n|き d j|く d k|け q o|こ b k|
-|きゃ b m|   |きゅ g i|   |きょ b p|
-|が f o|ぎ d i|ぐ v m|げ s l|ご t k|
-|ぎゃ ef o|   |ぎゅ x h|   |ぎょ f i|
-|さ s o|し f j|す q k|せ d o|そ v p|
-|しゃ r j|   |しゅ q p|しぇ fe k|しょ w p|
-|ざ b o|じ q j|ず c n|ぜ x o|ぞ s p|
-|じゃ x m|   |じゅ r p|じぇ b i|じょ t j|
-|た s k|ち b j|つ w k|て w o|と _ p|
-|ちゃ g n|   |ちゅ t p|ちぇ fe o|ちょ x p|
-|だ v o|ぢ t h|づ w i|で w j|ど e p|
-|な v k|に v j|ぬ d h|ね q l|の _ l|
-|にゃ vd m|   |にゅ s i|   |にょ wd j|
-|は e j|ひ g o|ふ f n|へ e n|ほ x j|
-|ひゃ dv n|   |ひゅ dw o|   |ひょ e i|
-|ふぁ dw n|ふぃ dv l|   |ふぇ r i|ふぉ dv p|
-|ば v n|び f l|ぶ e o|べ c m|ぼ dw j|
-|びゃ f u|   |びゅ dv k|   |びょ c i|
-|ぱ w n|ぴ g m|ぷ b l|ぺ q n|ぽ w m|
-|ぴゃ dw l|   |ぴゅ t m|   |ぴょ q i|
-|ま _ h|み d m|む f m|め c o|も e k|
-|みゃ ef m|   |みゅ vd k|   |みょ fe j|
-|や w h|   |ゆ ef p|   |よ d p|
-|ゃ vd l|   |ゅ t u|   |ょ dv m|
-|ら s n|り s j|る c k|れ c j|ろ g p|
-|りゃ s h|   |りゅ t i|   |りょ c p|
-|わ x k|ゐ wd o|   |ゑ vd n|を g k|
+|あ f l|い _ j|う _ o|え b k|お d j|
+|ぁ v m|ぃ ef k|ぅ vd l|ぇ t u|ぉ t p|
+|   |うぃ t n|   |うぇ dw k|うぉ ef i|
+|ゔぁ ef j|ゔぃ wd u|ゔ ef p|ゔぇ vd o|ゔぉ wd p|
+|か _ l|き _ h|く d l|け e l|こ s j|
+|きゃ c p|   |きゅ q i|   |きょ w i|
+|が v k|ぎ s p|ぐ b n|げ e n|ご r o|
+|ぎゃ ef l|   |ぎゅ r m|   |ぎょ t i|
+|さ g l|し _ n|す c j|せ w k|そ t j|
+|しゃ r k|   |しゅ e j|しぇ dw o|しょ x j|
+|ざ x l|じ w n|ず c n|ぜ r l|ぞ f i|
+|じゃ w h|   |じゅ fe j|じぇ w p|じょ x i|
+|た f k|ち e k|つ g k|て w l|と _ i|
+|ちゃ d h|   |ちゅ e i|ちぇ fe l|ちょ s i|
+|だ q k|ぢ dv o|づ t k|で v n|ど b j|
+|な d k|に w j|ぬ dv k|ね x n|の _ p|
+|にゃ dw j|   |にゅ v u|   |にょ ef m|
+|は f n|ひ r j|ふ c l|へ t l|ほ q j|
+|ひゃ dv j|   |ひゅ fe k|   |ひょ g u|
+|ふぁ dw l|ふぃ vd j|   |ふぇ t m|ふぉ v h|
+|ば b l|び v o|ぶ r n|べ d p|ぼ v i|
+|びゃ dv p|   |びゅ s u|   |びょ q u|
+|ぱ w o|ぴ b h|ぷ s o|ぺ b p|ぽ q n|
+|ぴゃ dv h|   |ぴゅ c h|   |ぴょ e u|
+|ま v l|み f p|む f u|め q l|も g j|
+|みゃ ef n|   |みゅ vd i|   |みょ x u|
+|や c k|   |ゆ b i|   |よ d i|
+|ゃ wd o|   |ゅ r p|   |ょ fe h|
+|ら s l|り d n|る v j|れ g n|ろ g i|
+|りゃ w m|   |りゅ w u|   |りょ c i|
+|わ s n|ゐ wd h|   |ゑ c m|を s k|
 |   |   |   |   |   |
 
 |   |   |
 |---|---|
-|っ|f k|
-|ゎ|fe i|
+|っ|f j|
+|ゎ|dv u|
 |ん|_ k|
-|ー|d l|
+|ー|d o|
 |   |   |
 
 |   |   |
 |---|---|
-|てぃ|q m|
-|でぃ|s m|
-|でゅ|t o|
-|とぅ|dv o|
-|どぅ|vd o|
+|てぃ|s h|
+|でぃ|f h|
+|でゅ|d u|
+|とぅ|wd k|
+|どぅ|dw h|
 |   |   |
 
 |   |   |
 |---|---|
-|います|r k|
-|された|t l|
-|ている|w l|
-|である|g l|
-|という|v l|
-|ました|b n|
-|ません|c l|
-|ように|x n|
-|わたし|ef k|
+|います|r i|
+|された|t o|
+|ている|e o|
+|である|c o|
+|という|v p|
+|ました|b o|
+|ません|g o|
+|ように|x k|
+|わたし|e m|
 |   |   |
 
 |   |   |
 |---|---|
-|あります|e m|
-|ください|t n|
+|あります|x o|
+|ください|q o|
 |   |   |
 
 |   |   |
 |---|---|
-|、|_ i|
-|。|_ m|
-|「|_ u|
-|」|e l|
-|『|r n|
-|』|r m|
-|・|r o|
-|（|x l|
-|）|r l|
+|、|_ m|
+|。|_ u|
+|「|d m|
+|」|f o|
+|『|s m|
+|』|g p|
+|・|e h|
+|（|g h|
+|）|e p|
 |   |   |
 
 ## 広告

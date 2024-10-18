@@ -14,10 +14,10 @@ RISCかな配列を覚えるためのブラウザゲームです。[開く](http
 
 配列表を印刷して、キーの位置で文字を覚えるのがお勧めです。
 
-- [Basic配列表.pdf](https://github.com/user-attachments/files/17359351/Basic.pdf)
-- [Advanced配列表.pdf](https://github.com/user-attachments/files/17359350/Advanced.pdf)
-- [Practical配列表.pdf](https://github.com/user-attachments/files/17359353/Practical.pdf)
-- [Maniac配列表.pdf](https://github.com/user-attachments/files/17359352/Maniac.pdf)
+- [Basic配列表.pdf](https://github.com/user-attachments/files/17428186/Basic.pdf)
+- [Advanced配列表.pdf](https://github.com/user-attachments/files/17428185/Advanced.pdf)
+- [Practical配列表.pdf](https://github.com/user-attachments/files/17428184/Practical.pdf)
+- [Maniac配列表.pdf](https://github.com/user-attachments/files/17428183/Maniac.pdf)
 
 なおBキーから単発で、Yキーから連続で、ローマ字が打てます。これを利用して、たとえば「ゔぁ」は"bva"で打ちます。
 

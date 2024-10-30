@@ -14,10 +14,10 @@ RISCかな配列を覚えるためのブラウザゲームです。[開く](http
 
 配列表を印刷して、キーの位置で文字を覚えるのがお勧めです。
 
-- [Basic配列表.pdf](https://github.com/user-attachments/files/17428186/Basic.pdf)
-- [Advanced配列表.pdf](https://github.com/user-attachments/files/17428185/Advanced.pdf)
-- [Practical配列表.pdf](https://github.com/user-attachments/files/17428184/Practical.pdf)
-- [Maniac配列表.pdf](https://github.com/user-attachments/files/17428183/Maniac.pdf)
+- [Basic配列表.pdf](https://github.com/user-attachments/files/17567319/Basic.pdf)
+- [Advanced配列表.pdf](https://github.com/user-attachments/files/17567320/Advanced.pdf)
+- [Practical配列表.pdf](https://github.com/user-attachments/files/17567322/Practical.pdf)
+- [Maniac配列表.pdf](https://github.com/user-attachments/files/17567324/Maniac.pdf)
 
 なおBキーから単発で、Yキーから連続で、ローマ字が打てます。これを利用して、たとえば「ゔぁ」は"bva"で打ちます。
 
@@ -51,28 +51,28 @@ RISCかな配列は、左手0～2打→右手1打の打鍵列で1モーラを出
 |---|---|---|---|---|
 |あ s l|い _ j|う _ o|え e k|お d l|
 |か _ l|き v l|く d n|け x l|こ w j|
-|きゃ v m|   |きゅ t i|   |きょ w i|
-|が v j|ぎ s p|ぐ w m|げ x n|ご s i|
-|   |   |   |   |ぎょ e i|
-|さ w k|し s j|す s o|せ c l|そ r j|
-|しゃ x k|   |しゅ x j|   |しょ g j|
-|ざ t k|じ w n|ず d m|ぜ g l|ぞ c i|
-|じゃ t m|   |じゅ dv j|   |じょ g i|
-|た _ i|ち v n|つ c k|て _ p|と d j|
-|ちゃ dw j|   |ちゅ d u|ちぇ wd l|ちょ x i|
-|だ w l|   |づ c p|で c n|ど c j|
-|な d k|に s n|ぬ dv k|ね t n|の _ n|
-|   |   |にゅ e u|   |   |
-|は _ m|ひ g n|ふ s m|へ g k|ほ t j|
-|   |   |   |   |ひょ g u|
-|ば r l|び f p|ぶ r n|べ vd j|ぼ ef i|
-|ぱ e l|ぴ w p|ぷ e o|ぺ v p|ぽ e n|
-|ま v o|み f m|む s u|め t l|も v k|
-|や d o|   |ゆ x u|   |よ d i|
-|ゃ g m|   |ゅ e p|   |ょ f u|
-|ら f l|り f n|る f k|れ e j|ろ w o|
-|   |   |りゅ w u|   |りょ r i|
-|わ v i|ゐ t u|   |ゑ dv n|を s k|
+|きゃ ds n|   |きゅ s u|   |きょ s i|
+|が v j|ぎ x o|ぐ w m|げ x n|ご w o|
+|   |   |   |   |ぎょ v u|
+|さ w k|し s j|す s o|せ e l|そ r j|
+|しゃ x k|   |しゅ e i|   |しょ x j|
+|ざ g k|じ e n|ず d m|ぜ g l|ぞ c o|
+|じゃ r p|   |じゅ sd j|   |じょ r i|
+|た _ i|ち c k|つ v k|て _ p|と d j|
+|ちゃ df j|   |ちゅ f u|ちぇ sd l|ちょ g i|
+|だ c l|   |づ c p|で c n|ど c j|
+|な d k|に s n|ぬ sd k|ね g n|の _ n|
+|   |   |にゅ w u|   |   |
+|は _ m|ひ w n|ふ v m|へ r k|ほ g j|
+|   |   |   |   |ひょ c u|
+|ば r l|び f p|ぶ r n|べ fd j|ぼ ds i|
+|ぱ e p|ぴ s p|ぷ w p|ぺ fe j|ぽ ds j|
+|ま v o|み s m|む e u|め w l|も s k|
+|や d o|   |ゆ g u|   |よ d i|
+|ゃ f m|   |ゅ g p|   |ょ d u|
+|ら f l|り v n|る f k|れ e j|ろ w i|
+|   |   |りゅ x u|   |りょ c i|
+|わ v i|ゐ sd h|   |ゑ fe p|を f n|
 |   |   |   |   |   |
 
 |   |   |
@@ -85,30 +85,30 @@ RISCかな配列は、左手0～2打→右手1打の打鍵列で1モーラを出
 |   |   |
 |---|---|
 |てぃ|e m|
-|でぃ|wd j|
+|でぃ|ef j|
 |   |   |
 
 |   |   |
 |---|---|
-|います|x o|
-|された|g o|
+|います|g o|
+|された|e o|
 |ている|f i|
-|である|t o|
+|である|r o|
 |という|d p|
-|ました|r o|
+|ました|x i|
 |   |   |
 
 |   |   |
 |---|---|
 |、|_ ,|
 |。|_ u|
-|「|x m|
-|」|c o|
+|「|g m|
+|」|v p|
 |『|r m|
 |』|c m|
 |・|_ h|
 |（|x p|
-|）|r k|
+|）|x m|
 |   |   |
 
 ## 広告

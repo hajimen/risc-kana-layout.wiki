@@ -4,7 +4,7 @@
 
 ## ローマ字テーブルファイル
 
-Google日本語入力用: [google-risc-roman-table.txt](https://github.com/user-attachments/files/17359177/google-risc-roman-table.txt)
+Google日本語入力用: [google-risc-romantable.txt](https://github.com/user-attachments/files/17946894/google-risc-romantable.txt)
 
 他のIME用のファイルにコンバートされたかたは、[issue](https://github.com/hajimen/risc-kana-layout/issues)にお寄せいただけると幸いです。
 
@@ -14,14 +14,15 @@ RISCかな配列を覚えるためのブラウザゲームです。[開く](http
 
 配列表を印刷して、キーの位置で文字を覚えるのがお勧めです。
 
-- [Basic配列表.pdf](https://github.com/user-attachments/files/17567319/Basic.pdf)
-- [Advanced配列表.pdf](https://github.com/user-attachments/files/17567320/Advanced.pdf)
-- [Practical配列表.pdf](https://github.com/user-attachments/files/17567322/Practical.pdf)
-- [Maniac配列表.pdf](https://github.com/user-attachments/files/17567324/Maniac.pdf)
+- [Basic配列表.pdf](https://github.com/user-attachments/files/17946761/Basic.pdf)
+- [Advanced配列表.pdf](https://github.com/user-attachments/files/17946764/Advanced.pdf)
+- [Practical配列表.pdf](https://github.com/user-attachments/files/17946774/Practical.pdf)
+- [Maniac配列表.pdf](https://github.com/user-attachments/files/17946782/Maniac.pdf)
+- [全配列表.pdf](https://github.com/user-attachments/files/17946786/All.pdf)
 
 なおBキーから単発で、Yキーから連続で、ローマ字が打てます。これを利用して、たとえば「ゔぁ」は"bva"で打ちます。
 
-Practicalで全ステージ「たいへんよくできました」を出せば、ローマ字より3割ほど速くなります。
+全レベル・全ステージで「たいへんよくできました」を出せば、ローマ字で人類最速の人よりも速くなっています。
 おそらく200～2000時間かかるでしょう。
 
 ### 攻略のヒント
@@ -41,7 +42,7 @@ Google日本語入力のローマ字テーブルをカスタマイズするこ�
 
 規則性がないので、覚えるのはローマ字よりずっと難しくなっています。
 
-設計に用いたコードは[このレポジトリ](https://github.com/hajimen/risc-kana-layout)に、設計の詳細は[RISC-kana-layout.md](https://github.com/hajimen/risc-kana-layout/tree/main/doc/RISC-kana-layout.md)にあります。
+設計に用いたコードは[このリポジトリ](https://github.com/hajimen/risc-kana-layout)に、設計の詳細は[RISC-kana-layout.md](https://github.com/hajimen/risc-kana-layout/tree/main/doc/RISC-kana-layout.md)にあります。
 
 ## 配列表
 

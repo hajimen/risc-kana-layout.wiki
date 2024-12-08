@@ -2,12 +2,6 @@
 
 お問い合わせ等は[issue](https://github.com/hajimen/risc-kana-layout/issues)にお願いします。
 
-## ローマ字テーブルファイル
-
-Google日本語入力用: [google-risc-romantable.txt](https://github.com/user-attachments/files/17946894/google-risc-romantable.txt)
-
-他のIME用のファイルにコンバートされたかたは、[issue](https://github.com/hajimen/risc-kana-layout/issues)にお寄せいただけると幸いです。
-
 ## RISCかな配列練習器
 
 RISCかな配列を覚えるためのブラウザゲームです。[開く](http://kaoriha.org/risc-kana-layout/)
@@ -23,12 +17,17 @@ RISCかな配列を覚えるためのブラウザゲームです。[開く](http
 なおBキーから単発で、Yキーから連続で、ローマ字が打てます。これを利用して、たとえば「ゔぁ」は"bva"で打ちます。
 
 全レベル・全ステージで「たいへんよくできました」を出せば、ローマ字で人類最速の人よりも速くなっています。
-おそらく200～2000時間かかるでしょう。
+おそらく500～2000時間かかるでしょう。
 
-### 攻略のヒント
+全部で112個しかないのに、呪われてるんじゃないかと思うほど、覚えるのが難しい配列です。覚えられないのは、あなただけではありません。
+この配列を覚えるのが難しくなっているメカニズムを研究する価値があるのではないかと思います。
+きっと生物の脳や認知機能についての発見があるでしょう。それほどまでに直感に反する難しさです。
 
-- Pは薬指で打ちます。
-- 全部で112個しかないのに、呪われてるんじゃないかと思うほど、覚えるのが難しい配列です。覚えられないのは、あなただけではありません。
+## ローマ字テーブルファイル
+
+Google日本語入力用: [google-risc-romantable.txt](https://github.com/user-attachments/files/17946894/google-risc-romantable.txt)
+
+他のIME用のファイルにコンバートされたかたは、[issue](https://github.com/hajimen/risc-kana-layout/issues)にお寄せいただけると幸いです。
 
 ## RISCかな配列とは
 
